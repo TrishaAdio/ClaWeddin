@@ -1,0 +1,125 @@
+/* Ornament system — "Sabeki Daker Saaj": shola-pith, rangta/jori foil, lal-paar, alpona.
+   Shapes live in masks/SVG; colours come from palette variables, so the config controls them. */
+@layer ornaments {
+  :root {
+    --fringe-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='24' viewBox='0 0 28 24'%3E%3Cpath d='M0 0h28v3H0z'/%3E%3Cpath d='M0 3q7 9 14 0q7 9 14 0' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Cpath d='M7 7.5V12M21 7.5v3' stroke='%23000'/%3E%3Ccircle cx='7' cy='14.6' r='2.7'/%3E%3Cpath d='M7 17.6 5 22h4z'/%3E%3Ccircle cx='21' cy='12.6' r='1.9'/%3E%3C/svg%3E");
+    --mukut-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 125' preserveAspectRatio='none'%3E%3Cpath d='M0 125 L0 52.5 C0 37.5 12 30 20 25 C24 15 34 12.5 38 10 C44 7.5 48 2.5 50 0 C52 2.5 56 7.5 62 10 C66 12.5 76 15 80 25 C88 30 100 37.5 100 52.5 L100 125Z'/%3E%3C/svg%3E");
+  }
+
+  /* ── Rangta / jori fringe (jhalar) with a transform-only foil shimmer ── */
+  .fringe {
+    position: absolute; left: 0; right: 0; height: 24px; z-index: 2;
+    background: var(--foil);
+    -webkit-mask: var(--fringe-mask) 0 0 / 28px 24px repeat-x;
+    mask: var(--fringe-mask) 0 0 / 28px 24px repeat-x;
+    overflow: hidden; pointer-events: none;
+  }
+  .fringe--top { top: 0; }
+  .fringe--bottom { bottom: 0; transform: scaleY(-1); }
+  .fringe::after {
+    content: ''; position: absolute; inset: 0; width: 40%;
+    background: linear-gradient(100deg, transparent, rgb(255 250 225 / .9) 50%, transparent);
+    transform: translateX(-120%);
+    animation: fringe-shine 7s var(--ease-swing) infinite;
+  }
+  @keyframes fringe-shine { 0% { transform: translateX(-120%); } 38%, 100% { transform: translateX(330%); } }
+
+  /* ── Lal-paar divider: red border, white band, thin gold thread ── */
+  .lalpaar {
+    height: 22px; width: 100%;
+    background:
+      radial-gradient(circle, var(--alta) 0 1.7px, transparent 2.3px) 9px 50% / 18px 100% repeat-x,
+      linear-gradient(to bottom, var(--alta) 0 6px, var(--jori) 6px 7px, var(--milk) 7px 15px, var(--jori) 15px 16px, var(--alta) 16px 22px);
+  }
+
+  /* ── Mukut (crown) arch frame for portraits ── */
+  .mukut { position: relative; aspect-ratio: 4 / 5; }
+  .mukut > .pic, .mukut > .curtain {
+    position: absolute; inset: 0;
+    -webkit-mask: var(--mukut-mask) center / 100% 100% no-repeat;
+    mask: var(--mukut-mask) center / 100% 100% no-repeat;
+  }
+  .mukut > .pic img { width: 100%; height: 100%; object-fit: cover; }
+  .mukut-frame { position: absolute; inset: -1.6% -2%; width: 104%; height: 103.2%; overflow: visible; pointer-events: none; }
+  .mukut-frame path { fill: none; stroke: var(--jori); stroke-width: 1.5; }
+  .mukut-frame path + path { stroke-width: .8; opacity: .7; }
+
+  /* ── Shola flowers & leaves (hero corners) ── */
+  .shola-spot {
+    position: absolute; left: var(--x); top: var(--y); width: var(--s); height: var(--s);
+    transform: translate(-50%, -50%) rotate(var(--r));
+    --petal: var(--milk); --petal-2: #FFF3DA; --petal-line: rgb(138 106 31 / .55);
+  }
+  .shola-spot__flower { position: relative; width: 100%; height: 100%; filter: drop-shadow(0 6px 10px rgb(90 15 30 / .12)); }
+  .shola-spot__leaf { position: absolute; width: 42%; height: 92%; left: 58%; top: 34%; transform: rotate(48deg); transform-origin: 20% 10%; }
+  @keyframes shola-float { from { transform: translate3d(0, -6px, 0) rotate(-5deg); } to { transform: translate3d(0, 6px, 0) rotate(5deg); } }
+
+  /* ── Foil text with a transform-only shimmer: a soft window slides right while its
+        content slides left by the same distance, so the glint moves but the text stays. ── */
+  .foil { position: relative; display: inline-block; }
+  .foil__base { background: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .foil--light .foil__base { background: none; color: var(--accent); }
+  .foil__shine {
+    position: absolute; top: 0; bottom: 0; left: 0; width: 30%; overflow: hidden; pointer-events: none;
+    -webkit-mask: linear-gradient(90deg, transparent, #000 50%, transparent);
+    mask: linear-gradient(90deg, transparent, #000 50%, transparent);
+    transform: translateX(-110%);
+    animation: foil-window 6.5s var(--ease-swing) 2s infinite;
+  }
+  .foil__shine-in {
+    display: block; width: calc(100% / .3); color: #FFF4CF; white-space: nowrap;
+    transform: translateX(33%);
+    animation: foil-inner 6.5s var(--ease-swing) 2s infinite;
+  }
+  .foil--light .foil__shine-in { color: #F6D88A; }
+  @keyframes foil-window { 0% { transform: translateX(-110%); } 40%, 100% { transform: translateX(340%); } }
+  @keyframes foil-inner { 0% { transform: translateX(33%); } 40%, 100% { transform: translateX(-102%); } }
+
+  /* ── Chalchitra arch (hero) ── */
+  .chalchitra { width: 100%; height: auto; overflow: visible; }
+  .cc-arc { fill: none; stroke: var(--cc-line, rgb(201 162 75 / .75)); stroke-width: 1.2; }
+  .cc-arc--bold { stroke-width: 2.4; }
+  .cc-arc--base { stroke-width: 1.6; }
+  .cc-kalka { color: var(--cc-kalka, rgb(179 18 44 / .5)); }
+  .cc-dot { fill: var(--cc-line, rgb(201 162 75 / .75)); }
+  .cc-petal { fill: none; stroke: var(--cc-line, rgb(201 162 75 / .75)); stroke-width: 1.1; }
+  .cc-ray { stroke: var(--cc-line, rgb(201 162 75 / .75)); stroke-width: .9; opacity: .5; stroke-dasharray: 2 7; }
+
+  /* ── Alpona (gate) ── */
+  .alpona { width: 100%; height: auto; overflow: visible; color: var(--shola); }
+  .alpona .draw { stroke-dasharray: 1 1; stroke-dashoffset: 1; animation: alpona-draw 1.5s var(--ease-swing) forwards; animation-delay: calc(var(--i) * 110ms + 150ms); }
+  .alpona .dot { fill: currentColor; opacity: 0; animation: fade-in .5s forwards; animation-delay: calc(var(--i) * 110ms + 250ms); }
+  .alpona__center { opacity: 0; transform-box: fill-box; transform-origin: center; animation: bloom 1s var(--ease-dhak) forwards; animation-delay: 1.05s; --petal: var(--shola); --petal-2: #FFE9C9; }
+  @keyframes alpona-draw { to { stroke-dashoffset: 0; } }
+  @keyframes fade-in { to { opacity: 1; } }
+  @keyframes bloom { from { opacity: 0; transform: scale(.4) rotate(-40deg); } to { opacity: 1; transform: none; } }
+
+  /* ── Ambient: dhunuchi smoke + diya glow (opacity/transform only; off on LOW) ── */
+  .ambient { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+  .smoke {
+    position: absolute; bottom: -20%; left: calc(4% + var(--i) * 19%);
+    width: 42vmin; height: 64vmin; border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(255 238 214 / .11), transparent 72%);
+    opacity: 0; animation: smoke 15s linear infinite; animation-delay: calc(var(--i) * -3s);
+  }
+  @keyframes smoke {
+    0% { transform: translate3d(0, 10%, 0) scale(.7) rotate(0deg); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translate3d(10%, -95%, 0) scale(1.45) rotate(28deg); opacity: 0; }
+  }
+  .ambient__diya { position: absolute; bottom: 7%; width: clamp(44px, 7vw, 72px); aspect-ratio: 1; }
+  .ambient__diya--l { left: 6%; }
+  .ambient__diya--r { right: 6%; }
+  .ambient__diya svg { position: relative; width: 100%; height: 100%; }
+  .ambient__diya .glow {
+    position: absolute; left: 50%; top: 20%; width: 320%; aspect-ratio: 1; translate: -50% -50%;
+    background: radial-gradient(closest-side, rgb(255 214 130 / .42), rgb(242 182 50 / .12) 55%, transparent);
+    animation: diya-glow 3.4s ease-in-out infinite alternate;
+  }
+  @keyframes diya-glow { from { opacity: .55; transform: scale(.9); } to { opacity: 1; transform: scale(1.06); } }
+  .diya-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flame 1.5s ease-in-out infinite alternate; }
+  @keyframes flame { from { transform: scale(.92, .96) rotate(-2deg); } to { transform: scale(1.04, 1.08) rotate(2deg); } }
+
+  /* Section texture */
+  .grain { background-image: var(--grain); }
+}

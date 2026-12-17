@@ -1,0 +1,42 @@
+/* Self-hosted WOFF2 (copied/subset by plugins/fonts.js). unicode-range means a face is
+   only downloaded when the page actually renders characters from that range. Tiro Bangla
+   and Hind Siliguri Bengali are preloaded from <head>; the rest load on demand. */
+@layer reset {
+  @font-face { font-family: 'Tiro Bangla'; src: url('/fonts/tiro-bangla-bengali-400.woff2') format('woff2'); font-weight: 400; font-display: swap;
+    unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0-1CF9, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+  @font-face { font-family: 'Tiro Bangla'; src: url('/fonts/tiro-bangla-latin-400.woff2') format('woff2'); font-weight: 400; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF; }
+
+  @font-face { font-family: 'Hind Siliguri'; src: url('/fonts/hind-siliguri-bengali-400.woff2') format('woff2'); font-weight: 400; font-display: swap;
+    unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0-1CF9, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+  @font-face { font-family: 'Hind Siliguri'; src: url('/fonts/hind-siliguri-bengali-600.woff2') format('woff2'); font-weight: 500 700; font-display: swap;
+    unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0-1CF9, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+  @font-face { font-family: 'Hind Siliguri'; src: url('/fonts/hind-siliguri-latin-400.woff2') format('woff2'); font-weight: 400; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF; }
+  @font-face { font-family: 'Hind Siliguri'; src: url('/fonts/hind-siliguri-latin-600.woff2') format('woff2'); font-weight: 500 700; font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF; }
+  /* Punctuation subsets, declared after the full Latin faces so they win for these
+     characters: a few KB instead of 14–27 KB when Bengali text contains a comma. */
+  @font-face { font-family: 'Hind Siliguri'; src: url('/fonts/hind-siliguri-punct-400.woff2') format('woff2'); font-weight: 400; font-display: swap;
+    unicode-range: U+0020-0040, U+0045, U+004E, U+00A0, U+00B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026; }
+  @font-face { font-family: 'Tiro Bangla'; src: url('/fonts/tiro-bangla-punct-400.woff2') format('woff2'); font-weight: 400; font-display: swap;
+    unicode-range: U+0020-0040, U+0045, U+004E, U+00A0, U+00B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026; }
+
+  /* Galada: subset to the couple's names only (see plugins/fonts.js) */
+  @font-face { font-family: 'Galada Names'; src: url('/fonts/galada-names-bengali.woff2') format('woff2'); font-display: swap;
+    unicode-range: U+0964-0965, U+0980-09FE, U+200C-200D, U+25CC; }
+  /* U+0020 is left out on purpose: spaces between Bengali names come from Tiro's subset. */
+  @font-face { font-family: 'Galada Names'; src: url('/fonts/galada-names-latin.woff2') format('woff2'); font-display: swap;
+    unicode-range: U+0021-00B6, U+00B8-00FF, U+2000-206F; }
+
+  @font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-garamond-latin-500.woff2') format('woff2'); font-weight: 400 500; font-display: swap; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-garamond-latin-600.woff2') format('woff2'); font-weight: 600 700; font-display: swap; }
+  @font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2'); font-weight: 400 600; font-style: italic; font-display: swap; }
+  @font-face { font-family: 'Inter'; src: url('/fonts/inter-latin-var.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+
+  /* Metric-adjusted local fallbacks keep the swap from shifting layout. */
+  @font-face { font-family: 'Inter Fallback'; src: local('Arial'), local('Helvetica'), local('Roboto'); size-adjust: 107%; ascent-override: 90%; descent-override: 22.5%; line-gap-override: 0%; }
+  @font-face { font-family: 'Cormorant Fallback'; src: local('Georgia'), local('Times New Roman'), local('Noto Serif'); size-adjust: 88%; ascent-override: 104%; descent-override: 32%; line-gap-override: 0%; }
+  @font-face { font-family: 'Bangla Fallback'; src: local('Noto Sans Bengali'), local('NotoSansBengali-Regular'), local('Nirmala UI'), local('Kohinoor Bangla'), local('Bangla Sangam MN'), local('Vrinda'); size-adjust: 96%; }
+  @font-face { font-family: 'Bangla Serif Fallback'; src: local('Noto Serif Bengali'), local('NotoSerifBengali-Regular'), local('Shonar Bangla'), local('Bangla MN'), local('Noto Sans Bengali'); size-adjust: 98%; }
+}

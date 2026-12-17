@@ -1,0 +1,80 @@
+@layer sections {
+  .section {
+    position: relative;
+    padding-block: var(--section-pad);
+    padding-inline: max(20px, var(--safe-l)) max(20px, var(--safe-r));
+    background-color: var(--bg);
+  }
+  .section__inner { position: relative; z-index: 1; max-width: var(--maxw); margin-inline: auto; }
+  .section__head {
+    display: grid; justify-items: center; gap: var(--s2);
+    max-width: 760px; margin: 0 auto var(--s6); text-align: center;
+  }
+  .section__title { font-size: var(--fs-2xl); }
+  .section__lede { max-width: 34em; color: var(--text-soft); font-size: var(--fs-lg); }
+
+  .section--dark, .footer {
+    background: radial-gradient(120% 90% at 50% 0%, var(--dark-bg-2), var(--dark-bg) 62%), var(--dark-bg);
+    color: var(--on-dark);
+    --heading: var(--on-dark-heading);
+    --label: var(--rangta);
+    --accent: var(--on-dark-accent);
+    --text-soft: var(--on-dark-soft);
+    --text: var(--on-dark);
+    --hairline: rgb(232 208 138 / .22);
+    --surface: #3A1019;
+    color-scheme: dark;
+  }
+  .section--dark > .fringe--top, .footer > .fringe--top { top: 0; }
+
+  /* Below-the-fold sections are skipped by the renderer until near the viewport.
+     (Sections with pinned scroll scenes — card, couple, gallery — are excluded on purpose:
+     containment would break position:fixed pinning.) */
+  .section--countdown, .section--story, .section--events, .section--venue, .section--rsvp, .footer {
+    contain: layout paint style;
+    content-visibility: auto;
+  }
+  .section--countdown { contain-intrinsic-size: auto 760px; }
+  .section--story { contain-intrinsic-size: auto 1100px; }
+  .section--events { contain-intrinsic-size: auto 1900px; }
+  .section--venue { contain-intrinsic-size: auto 1300px; }
+  .section--rsvp { contain-intrinsic-size: auto 1100px; }
+  .footer { contain-intrinsic-size: auto 900px; }
+  @media (min-width: 1100px) {
+    .section--events { contain-intrinsic-size: auto 1000px; }
+    .section--venue { contain-intrinsic-size: auto 900px; }
+  }
+
+  /* Display-font roles: set per-language families; spans pick the right one. */
+  :is(.eyebrow-display, .hero__religion, .hero__date-main, .person__label, .person__bio, .story__date, .story__text,
+      .paper__religion, .paper__title, .paper__salutation, .paper__hosts, .paper__date--bn, .cd__digits, .cd__status-title,
+      .footer__closing, .rsvp__success-text, .gate__religion, .gate__title, .guest-greeting, .venue__name) {
+    --ff-bn: var(--font-bn-display);
+    --ff-en: var(--font-latin-display);
+    font-family: var(--ff-bn);
+  }
+  :root[lang='en'] :is(.hero__religion, .hero__date-main, .person__label, .person__bio, .story__date, .story__text,
+      .paper__religion, .paper__title, .paper__salutation, .paper__hosts, .paper__date--bn, .cd__digits, .cd__status-title,
+      .footer__closing, .rsvp__success-text, .gate__religion, .gate__title, .guest-greeting, .venue__name) { font-family: var(--ff-en); }
+  /* Bengali UI accents (buttons, labels, badges) use the preloaded single-weight display
+     face instead of Hind Siliguri 600: one less 73 KB font on the critical path. */
+  :is(.btn, .lang-toggle__btn, .eyebrow, .tabs__tab, .cal-menu__list a, .event__row dt, .event__row dd, .event__badge,
+      .person__profession, .paper__label, .paper__events strong, .field__label, .choice__box, .contact__name,
+      .venue__fact dt, .skip-link, .cd-pill) {
+    --ff-bn: var(--font-bn-ui);
+  }
+  :root[lang='bn'] :is(.btn, .lang-toggle__btn, .eyebrow, .tabs__tab, .cal-menu__list a, .event__row dt, .event__row dd, .event__badge,
+      .person__profession, .paper__label, .paper__events strong, .field__label, .choice__box, .contact__name, .venue__fact dt, .skip-link, .cd-pill),
+  :is(.btn, .eyebrow, .tabs__tab, .cal-menu__list a, .event__row dt, .event__row dd, .event__badge, .person__profession, .paper__label,
+      .paper__events strong, .field__label, .choice__box, .contact__name, .venue__fact dt, .skip-link, .cd-pill) [lang|='bn'],
+  .lang-toggle__btn[lang|='bn'] {
+    font-family: var(--ff-bn);
+    font-weight: 400;
+  }
+  :is(.hero__names, .gate__names, .gate__mono, .topbar__mono, .paper__names, .person__name) {
+    --ff-bn: var(--font-names);
+    --ff-en: var(--font-names);
+    font-family: var(--font-names);
+    font-weight: 400;
+  }
+}

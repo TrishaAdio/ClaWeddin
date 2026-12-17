@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.tmp/
+qa-report/
+.gh-pages/
+*.zip
+.DS_Store
+
+# Generated on every `npm run dev` / `npm run build` by plugins/wedding-plugin.js
+public/media/optimized/
+public/fonts/
+public/calendar/
+public/icons/
+public/manifest.webmanifest
+public/robots.txt

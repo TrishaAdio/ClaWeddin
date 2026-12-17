@@ -1,0 +1,85 @@
+/* Design tokens. The raw palette (--shola, --alta, …) is injected from wedding.config.js
+   into <head>; everything here is semantic and derived from it. */
+@layer tokens {
+  :root {
+    /* surfaces & text — light (default) */
+    --bg: var(--shola);
+    --surface: var(--milk);
+    --surface-2: #FBF1DF;
+    --text: var(--ink);
+    --text-soft: #4E3B41;           /* 9.6:1 on shola */
+    --heading: var(--maroon);
+    --accent: var(--alta);          /* 6.5:1 on shola: OK for text */
+    --label: var(--old-gold);       /* 4.8:1 on shola: small labels */
+    --hairline: rgb(138 106 31 / 0.28);
+    --shadow-paper: 0 30px 60px -32px rgb(42 10 18 / 0.5), 0 2px 6px rgb(42 10 18 / 0.08);
+
+    /* dark sections (countdown, venue, footer) */
+    --dark-bg: var(--night);
+    --dark-bg-2: #3A0F1A;
+    --on-dark: var(--shola);        /* 17:1 on night */
+    --on-dark-soft: #E7D7C3;
+    --on-dark-heading: var(--rangta);
+    --on-dark-accent: #F2A9B2;
+
+    /* fonts per language; elements switch roles by redefining --ff-bn / --ff-en */
+    --font-bn-display: 'Tiro Bangla', 'Bangla Serif Fallback', serif;
+    --font-bn-body: 'Hind Siliguri', 'Bangla Fallback', sans-serif;
+    --font-names: 'Galada Names', 'Tiro Bangla', 'Bangla Serif Fallback', serif;
+    --font-latin-display: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
+    --font-latin-ui: 'Inter', 'Inter Fallback', system-ui, sans-serif;
+    --ff-bn: var(--font-bn-body);
+    --ff-en: var(--font-latin-ui);
+    /* UI accents (buttons, eyebrows, labels) use the single-weight, preloaded display face in
+       Bengali, so Hind Siliguri 600 stays off the critical path. */
+    --font-bn-ui: var(--font-bn-display);
+
+    /* fluid type scale */
+    --fs-xs: clamp(0.78rem, 0.75rem + 0.15vw, 0.86rem);
+    --fs-sm: clamp(0.9rem, 0.86rem + 0.2vw, 1rem);
+    --fs-md: clamp(1rem, 0.96rem + 0.22vw, 1.13rem);
+    --fs-lg: clamp(1.15rem, 1.04rem + 0.55vw, 1.45rem);
+    --fs-xl: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+    --fs-2xl: clamp(2.2rem, 1.5rem + 3.2vw, 4.2rem);
+    --fs-names: clamp(3.5rem, 2rem + 8vw, 8.75rem);
+
+    /* 8px spacing grid */
+    --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 40px; --s6: 48px; --s8: 64px; --s10: 80px; --s12: 96px;
+    --section-pad: clamp(72px, 11vh, 140px);
+    --maxw: 1200px;
+    --radius: 18px;
+    --radius-lg: 28px;
+
+    /* motion: dhak rhythm, fast attack and soft landing */
+    --ease-dhak: cubic-bezier(.22, 1, .36, 1);
+    --ease-swing: cubic-bezier(.65, 0, .35, 1);
+    --dur: 0.9s;
+
+    --safe-t: env(safe-area-inset-top, 0px);
+    --safe-b: env(safe-area-inset-bottom, 0px);
+    --safe-l: env(safe-area-inset-left, 0px);
+    --safe-r: env(safe-area-inset-right, 0px);
+    --topbar-h: 60px;
+
+    /* textures (neutral grey noise, colour-free so it suits every palette) */
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+    color-scheme: light;
+  }
+
+  /* Royal night variant */
+  :root[data-theme='night'] {
+    --bg: var(--night);
+    --surface: #3A1019;
+    --surface-2: #451523;
+    --text: var(--shola);
+    --text-soft: #E2D2C0;
+    --heading: var(--rangta);
+    --accent: var(--on-dark-accent);
+    --label: var(--rangta);
+    --hairline: rgb(232 208 138 / 0.22);
+    --shadow-paper: 0 30px 60px -28px rgb(0 0 0 / 0.7);
+    --dark-bg: #1A050B;
+    --dark-bg-2: #2C0912;
+    color-scheme: dark;
+  }
+}
