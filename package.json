@@ -19,7 +19,8 @@
     "qa:tiers": "node scripts/qa/tier-downgrade.mjs",
     "qa:screenshots": "node scripts/qa/screenshots.mjs",
     "qa:offline": "node scripts/qa/offline.mjs",
-    "deploy": "node scripts/deploy-gh-pages.mjs"
+    "deploy": "node scripts/deploy-gh-pages.mjs",
+    "qa:live": "node scripts/qa/live.mjs"
   },
   "type": "module",
   "private": true,
