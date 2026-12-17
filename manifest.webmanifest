@@ -1,0 +1,29 @@
+{
+  "name": "অর্ণব ও ঋতুপর্ণা · শুভ বিবাহ",
+  "short_name": "অর্ণব ও ঋতুপর্ণা",
+  "description": "রবিবার, ৭ ফেব্রুয়ারি ২০২৭ · শুভম ব্যাঙ্কোয়েট হল, কলকাতা। সপরিবারে আপনার সাদর আমন্ত্রণ।",
+  "lang": "bn",
+  "start_url": "/ClaWeddin/",
+  "scope": "/ClaWeddin/",
+  "display": "standalone",
+  "background_color": "#FFF8EC",
+  "theme_color": "#5A0F1E",
+  "icons": [
+    {
+      "src": "/ClaWeddin/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ClaWeddin/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/ClaWeddin/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//arnab-rituparna//wedding invitation//BN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:অর্ণব ও ঋতুপর্ণা · শুভ ব
+ িবাহ
+BEGIN:VEVENT
+UID:gaye-holud.arnab-rituparna@trishaadio.github.io
+DTSTAMP:20261217T185836Z
+DTSTART:20270206T050000Z
+DTEND:20270206T080000Z
+SUMMARY:গায়ে হলুদ · অর্ণব ও ঋতুপর
+ ্ণা
+LOCATION:বধূর বাড়ি\, ৪৫\, গড়িয়াহ
+ াট রোড\, কলকাতা ৭০০০১৯
+GEO:22.5176;88.3667
+DESCRIPTION:গায়ে হলুদ · অর্ণব ও ঋতু
+ পর্ণা\nশনিবার\, ৬ ফেব্রুয়ার
+ ি ২০২৭ · সকাল ১০:৩০\nসাজপোশাক: 
+ হলুদ বা সাদা\n\nGaye Holud · Arnab & Rituparna\nDress
+  code: Yellow or white\nhttps://trishaadio.github.io/ClaWeddin/
+URL:https://trishaadio.github.io/ClaWeddin/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গায়ে হলুদ
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:biye.arnab-rituparna@trishaadio.github.io
+DTSTAMP:20261217T185836Z
+DTSTART:20270207T140000Z
+DTEND:20270207T180000Z
+SUMMARY:শুভ বিবাহ · অর্ণব ও ঋতুপর্
+ ণা
+LOCATION:শুভম ব্যাঙ্কোয়েট হল\, ৮৮\
+ , লেক গার্ডেনস রোড\, কলকাতা ৭০
+ ০০৪৫
+GEO:22.5;88.36
+DESCRIPTION:শুভ বিবাহ · অর্ণব ও ঋতুপ
+ র্ণা\nরবিবার\, ৭ ফেব্রুয়ারি 
+ ২০২৭ · সন্ধ্যা ৭:৩০ (লগ্ন সন্
+ ধ্যা ৭:৪২)\nসাজপোশাক: লাল\, মের
+ ুন বা সোনালি\, চেনা বিয়ের সা
+ জ\n\nThe Wedding · Arnab & Rituparna\nDress code: Red\, maroon or gold\
+ , classic wedding finery\nhttps://trishaadio.github.io/ClaWeddin/
+URL:https://trishaadio.github.io/ClaWeddin/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:শুভ বিবাহ
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bou-bhat.arnab-rituparna@trishaadio.github.io
+DTSTAMP:20261217T185836Z
+DTSTART:20270208T133000Z
+DTEND:20270208T173000Z
+SUMMARY:বউভাত / রিসেপশন · অর্ণব ও ঋ
+ তুপর্ণা
+LOCATION:দ্য গ্র্যান্ড অঙ্গন\, সল্
+ টলেক\, কলকাতা
+GEO:22.5867;88.4171
+DESCRIPTION:বউভাত / রিসেপশন · অর্ণব ও 
+ ঋতুপর্ণা\nসোমবার\, ৮ ফেব্রুয
+ ়ারি ২০২৭ · সন্ধ্যা ৭:০০\nসাজ
+ পোশাক: ফর্মাল বা ঐতিহ্যবাহী\
+ n\nBou Bhat / Reception · Arnab & Rituparna\nDress code: Formal or tradit
+ ional\nhttps://trishaadio.github.io/ClaWeddin/
+URL:https://trishaadio.github.io/ClaWeddin/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বউভাত / রিসেপশন
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

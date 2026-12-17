@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//arnab-rituparna//wedding invitation//BN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:অর্ণব ও ঋতুপর্ণা · শুভ ব
+ িবাহ
+BEGIN:VEVENT
+UID:bou-bhat.arnab-rituparna@trishaadio.github.io
+DTSTAMP:20261217T185836Z
+DTSTART:20270208T133000Z
+DTEND:20270208T173000Z
+SUMMARY:বউভাত / রিসেপশন · অর্ণব ও ঋ
+ তুপর্ণা
+LOCATION:দ্য গ্র্যান্ড অঙ্গন\, সল্
+ টলেক\, কলকাতা
+GEO:22.5867;88.4171
+DESCRIPTION:বউভাত / রিসেপশন · অর্ণব ও 
+ ঋতুপর্ণা\nসোমবার\, ৮ ফেব্রুয
+ ়ারি ২০২৭ · সন্ধ্যা ৭:০০\nসাজ
+ পোশাক: ফর্মাল বা ঐতিহ্যবাহী\
+ n\nBou Bhat / Reception · Arnab & Rituparna\nDress code: Formal or tradit
+ ional\nhttps://trishaadio.github.io/ClaWeddin/
+URL:https://trishaadio.github.io/ClaWeddin/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বউভাত / রিসেপশন
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

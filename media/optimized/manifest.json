@@ -1,0 +1,251 @@
+{
+ "/media/groom.jpg": {
+  "hash": "80c53ed7",
+  "width": 1200,
+  "height": 1500,
+  "files": [
+   "groom-480.80c53ed7.avif",
+   "groom-480.80c53ed7.webp",
+   "groom-480.80c53ed7.jpg",
+   "groom-800.80c53ed7.avif",
+   "groom-800.80c53ed7.webp",
+   "groom-800.80c53ed7.jpg",
+   "groom-1200.80c53ed7.avif",
+   "groom-1200.80c53ed7.webp",
+   "groom-1200.80c53ed7.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/groom-480.80c53ed7.avif 480w, /media/optimized/groom-800.80c53ed7.avif 800w, /media/optimized/groom-1200.80c53ed7.avif 1200w",
+   "webp": "/media/optimized/groom-480.80c53ed7.webp 480w, /media/optimized/groom-800.80c53ed7.webp 800w, /media/optimized/groom-1200.80c53ed7.webp 1200w",
+   "jpeg": "/media/optimized/groom-480.80c53ed7.jpg 480w, /media/optimized/groom-800.80c53ed7.jpg 800w, /media/optimized/groom-1200.80c53ed7.jpg 1200w"
+  },
+  "fallback": "/media/optimized/groom-800.80c53ed7.jpg",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBQCdASoYAB4APt1gqU4opaOiMBgIARAbiUAXYDuAD0SzfIqjjPL1NjefITnbEQguvAoFAAD+6+hCiq3F3LMw5IqCws5EVJD80T60llqzZrRK9KfnmTmCkWGK1ZajIloioqpvivkDCb1PRgdQbn8F8nmriEIhOD0l6bM53KM19pImB6L7vWj5vpdIL4zgPlUwknHqjaFVkh0cbr3Puj793yypg1Tqm0gCrEXTiIAAAA==",
+  "color": "rgb(88,24,40)"
+ },
+ "/media/bride.jpg": {
+  "hash": "484e6dce",
+  "width": 1200,
+  "height": 1500,
+  "files": [
+   "bride-480.484e6dce.avif",
+   "bride-480.484e6dce.webp",
+   "bride-480.484e6dce.jpg",
+   "bride-800.484e6dce.avif",
+   "bride-800.484e6dce.webp",
+   "bride-800.484e6dce.jpg",
+   "bride-1200.484e6dce.avif",
+   "bride-1200.484e6dce.webp",
+   "bride-1200.484e6dce.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/bride-480.484e6dce.avif 480w, /media/optimized/bride-800.484e6dce.avif 800w, /media/optimized/bride-1200.484e6dce.avif 1200w",
+   "webp": "/media/optimized/bride-480.484e6dce.webp 480w, /media/optimized/bride-800.484e6dce.webp 800w, /media/optimized/bride-1200.484e6dce.webp 1200w",
+   "jpeg": "/media/optimized/bride-480.484e6dce.jpg 480w, /media/optimized/bride-800.484e6dce.jpg 800w, /media/optimized/bride-1200.484e6dce.jpg 1200w"
+  },
+  "fallback": "/media/optimized/bride-800.484e6dce.jpg",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoYAB4APt1mrFEopSQiqAgBEBuJagCsL5OVf0cGTJ/c4xaHpHhwKq6vxqDeAC95AAD+2QPmtyaiOqD5Z0vQUcS8g7F2bAZKw8Uqk5z5jwRaYxm1fc6Xdk0i+ch0BCUTvtTqjt0zb3+bx/0fxw04L0wPMom7Ryr1NnSppcAvDt2DWql9nHCJiuoSIAwWj8LmRGKCYSxNHyYxFg8uzVqvThDx+6X7ANAt/qnSYvy7Bsp6lydy0F6q8WyVzGjRAAAA",
+  "color": "rgb(104,24,40)"
+ },
+ "/media/pre-wedding-01.jpg": {
+  "hash": "64d5d361",
+  "width": 1200,
+  "height": 1500,
+  "files": [
+   "pre-wedding-01-480.64d5d361.avif",
+   "pre-wedding-01-480.64d5d361.webp",
+   "pre-wedding-01-480.64d5d361.jpg",
+   "pre-wedding-01-800.64d5d361.avif",
+   "pre-wedding-01-800.64d5d361.webp",
+   "pre-wedding-01-800.64d5d361.jpg",
+   "pre-wedding-01-1200.64d5d361.avif",
+   "pre-wedding-01-1200.64d5d361.webp",
+   "pre-wedding-01-1200.64d5d361.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-01-480.64d5d361.avif 480w, /media/optimized/pre-wedding-01-800.64d5d361.avif 800w, /media/optimized/pre-wedding-01-1200.64d5d361.avif 1200w",
+   "webp": "/media/optimized/pre-wedding-01-480.64d5d361.webp 480w, /media/optimized/pre-wedding-01-800.64d5d361.webp 800w, /media/optimized/pre-wedding-01-1200.64d5d361.webp 1200w",
+   "jpeg": "/media/optimized/pre-wedding-01-480.64d5d361.jpg 480w, /media/optimized/pre-wedding-01-800.64d5d361.jpg 800w, /media/optimized/pre-wedding-01-1200.64d5d361.jpg 1200w"
+  },
+  "fallback": "/media/optimized/pre-wedding-01-800.64d5d361.jpg",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoYAB4APtVUpkyoJKOiMAwBABqJaACw7B5AM18IbGJGC6F5O0xKsn5pAgAA/olIdx5YCjSXyxHKXU26cSggS+5gyH44yGfS8BTxZ2rS6e2c28XayRSwJliAm0noJxoc0oC46zqRogzdCpy7xADwhyayRzquy7u8U1Px2vk9rTfI8zbhb3uv3HiIQRbsQt5+Z1uPZE6YAAA=",
+  "color": "rgb(72,24,40)"
+ },
+ "/media/pre-wedding-02.jpg": {
+  "hash": "b14b7747",
+  "width": 1600,
+  "height": 1067,
+  "files": [
+   "pre-wedding-02-480.b14b7747.avif",
+   "pre-wedding-02-480.b14b7747.webp",
+   "pre-wedding-02-480.b14b7747.jpg",
+   "pre-wedding-02-800.b14b7747.avif",
+   "pre-wedding-02-800.b14b7747.webp",
+   "pre-wedding-02-800.b14b7747.jpg",
+   "pre-wedding-02-1200.b14b7747.avif",
+   "pre-wedding-02-1200.b14b7747.webp",
+   "pre-wedding-02-1200.b14b7747.jpg",
+   "pre-wedding-02-1600.b14b7747.avif",
+   "pre-wedding-02-1600.b14b7747.webp",
+   "pre-wedding-02-1600.b14b7747.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-02-480.b14b7747.avif 480w, /media/optimized/pre-wedding-02-800.b14b7747.avif 800w, /media/optimized/pre-wedding-02-1200.b14b7747.avif 1200w, /media/optimized/pre-wedding-02-1600.b14b7747.avif 1600w",
+   "webp": "/media/optimized/pre-wedding-02-480.b14b7747.webp 480w, /media/optimized/pre-wedding-02-800.b14b7747.webp 800w, /media/optimized/pre-wedding-02-1200.b14b7747.webp 1200w, /media/optimized/pre-wedding-02-1600.b14b7747.webp 1600w",
+   "jpeg": "/media/optimized/pre-wedding-02-480.b14b7747.jpg 480w, /media/optimized/pre-wedding-02-800.b14b7747.jpg 800w, /media/optimized/pre-wedding-02-1200.b14b7747.jpg 1200w, /media/optimized/pre-wedding-02-1600.b14b7747.jpg 1600w"
+  },
+  "fallback": "/media/optimized/pre-wedding-02-800.b14b7747.jpg",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACQBACdASoYABAAPt1apkyopSOiMAgBEBuJZACdMoAyyvH4XN68jEhUB8xMuQAA/sBNQMNzTstr2uKjZlrHSa2tVJrJZPgcXoTeXuzqz4trG41TzXVtINfGVZ2ifC4Ddq/rKmh0nj5PiRNz5IfqPjBj7sJhtg8m8W9ExlzjO6+kC6a1vnmFZI8Ffn3TFNyA64AAAA==",
+  "color": "rgb(88,24,40)"
+ },
+ "/media/pre-wedding-03.jpg": {
+  "hash": "ca131307",
+  "width": 1000,
+  "height": 1500,
+  "files": [
+   "pre-wedding-03-480.ca131307.avif",
+   "pre-wedding-03-480.ca131307.webp",
+   "pre-wedding-03-480.ca131307.jpg",
+   "pre-wedding-03-800.ca131307.avif",
+   "pre-wedding-03-800.ca131307.webp",
+   "pre-wedding-03-800.ca131307.jpg",
+   "pre-wedding-03-1000.ca131307.avif",
+   "pre-wedding-03-1000.ca131307.webp",
+   "pre-wedding-03-1000.ca131307.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-03-480.ca131307.avif 480w, /media/optimized/pre-wedding-03-800.ca131307.avif 800w, /media/optimized/pre-wedding-03-1000.ca131307.avif 1000w",
+   "webp": "/media/optimized/pre-wedding-03-480.ca131307.webp 480w, /media/optimized/pre-wedding-03-800.ca131307.webp 800w, /media/optimized/pre-wedding-03-1000.ca131307.webp 1000w",
+   "jpeg": "/media/optimized/pre-wedding-03-480.ca131307.jpg 480w, /media/optimized/pre-wedding-03-800.ca131307.jpg 800w, /media/optimized/pre-wedding-03-1000.ca131307.jpg 1000w"
+  },
+  "fallback": "/media/optimized/pre-wedding-03-800.ca131307.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASoYACQAPt1kqE4opaOiMBVYARAbiWMAwoAubX0C1v48jTcX05nIPSanoTKAAP7wvLar50Zrj5WS27IJ+fMSuj73OWNTq4YsXs/GKMl2TvS+xQxMNTicr4HNKJAnkKMLPNpJVXV1D5ppa0YBua/2/4Qo7xTPMWGU6YcHP+pS2P/qlY4MJFMOf4sZAAA=",
+  "color": "rgb(40,24,24)"
+ },
+ "/media/pre-wedding-04.jpg": {
+  "hash": "4c7feba7",
+  "width": 1400,
+  "height": 1400,
+  "files": [
+   "pre-wedding-04-480.4c7feba7.avif",
+   "pre-wedding-04-480.4c7feba7.webp",
+   "pre-wedding-04-480.4c7feba7.jpg",
+   "pre-wedding-04-800.4c7feba7.avif",
+   "pre-wedding-04-800.4c7feba7.webp",
+   "pre-wedding-04-800.4c7feba7.jpg",
+   "pre-wedding-04-1200.4c7feba7.avif",
+   "pre-wedding-04-1200.4c7feba7.webp",
+   "pre-wedding-04-1200.4c7feba7.jpg",
+   "pre-wedding-04-1400.4c7feba7.avif",
+   "pre-wedding-04-1400.4c7feba7.webp",
+   "pre-wedding-04-1400.4c7feba7.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-04-480.4c7feba7.avif 480w, /media/optimized/pre-wedding-04-800.4c7feba7.avif 800w, /media/optimized/pre-wedding-04-1200.4c7feba7.avif 1200w, /media/optimized/pre-wedding-04-1400.4c7feba7.avif 1400w",
+   "webp": "/media/optimized/pre-wedding-04-480.4c7feba7.webp 480w, /media/optimized/pre-wedding-04-800.4c7feba7.webp 800w, /media/optimized/pre-wedding-04-1200.4c7feba7.webp 1200w, /media/optimized/pre-wedding-04-1400.4c7feba7.webp 1400w",
+   "jpeg": "/media/optimized/pre-wedding-04-480.4c7feba7.jpg 480w, /media/optimized/pre-wedding-04-800.4c7feba7.jpg 800w, /media/optimized/pre-wedding-04-1200.4c7feba7.jpg 1200w, /media/optimized/pre-wedding-04-1400.4c7feba7.jpg 1400w"
+  },
+  "fallback": "/media/optimized/pre-wedding-04-800.4c7feba7.jpg",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBQCdASoYABgAPt1orFEopaQiqAgBEBuJQBOmXHBTOeQQr6ruD4y9C+9ggSh9kADNGBJTagAA/suJBEDO8Q1xwfh60TzTmQydS5GnX6RbD561HTXxbhzGRRr97sUiZOdBkHO5XZqZjDL/L5xN/D+XCAF70A1JykammzNZvwAAAA==",
+  "color": "rgb(120,40,40)"
+ },
+ "/media/pre-wedding-05.jpg": {
+  "hash": "9e1d295d",
+  "width": 1200,
+  "height": 1500,
+  "files": [
+   "pre-wedding-05-480.9e1d295d.avif",
+   "pre-wedding-05-480.9e1d295d.webp",
+   "pre-wedding-05-480.9e1d295d.jpg",
+   "pre-wedding-05-800.9e1d295d.avif",
+   "pre-wedding-05-800.9e1d295d.webp",
+   "pre-wedding-05-800.9e1d295d.jpg",
+   "pre-wedding-05-1200.9e1d295d.avif",
+   "pre-wedding-05-1200.9e1d295d.webp",
+   "pre-wedding-05-1200.9e1d295d.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-05-480.9e1d295d.avif 480w, /media/optimized/pre-wedding-05-800.9e1d295d.avif 800w, /media/optimized/pre-wedding-05-1200.9e1d295d.avif 1200w",
+   "webp": "/media/optimized/pre-wedding-05-480.9e1d295d.webp 480w, /media/optimized/pre-wedding-05-800.9e1d295d.webp 800w, /media/optimized/pre-wedding-05-1200.9e1d295d.webp 1200w",
+   "jpeg": "/media/optimized/pre-wedding-05-480.9e1d295d.jpg 480w, /media/optimized/pre-wedding-05-800.9e1d295d.jpg 800w, /media/optimized/pre-wedding-05-1200.9e1d295d.jpg 1200w"
+  },
+  "fallback": "/media/optimized/pre-wedding-05-800.9e1d295d.jpg",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBQCdASoYAB4APt1gp04opaMiKA1REBuJQBfogkoDGTkZch2Rg5jvsGrZdKg+69XluVnyWAD+1xQHAer/leAnaxKcE7PaVg6xhASoggnwK9mTaYfwNlqmNdZoNFlGg42tDcqZMONYRVZHQGVjnoOnWX3KGBRUEbhqKjVe0kM/u6YB4Kfrk40ehnGii3DvUgK9jG7vdfBsCLA9lIp4CRWQogP/8WAr0KyjPxu9AAA=",
+  "color": "rgb(248,232,216)"
+ },
+ "/media/pre-wedding-06.jpg": {
+  "hash": "94747b5b",
+  "width": 1600,
+  "height": 1067,
+  "files": [
+   "pre-wedding-06-480.94747b5b.avif",
+   "pre-wedding-06-480.94747b5b.webp",
+   "pre-wedding-06-480.94747b5b.jpg",
+   "pre-wedding-06-800.94747b5b.avif",
+   "pre-wedding-06-800.94747b5b.webp",
+   "pre-wedding-06-800.94747b5b.jpg",
+   "pre-wedding-06-1200.94747b5b.avif",
+   "pre-wedding-06-1200.94747b5b.webp",
+   "pre-wedding-06-1200.94747b5b.jpg",
+   "pre-wedding-06-1600.94747b5b.avif",
+   "pre-wedding-06-1600.94747b5b.webp",
+   "pre-wedding-06-1600.94747b5b.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-06-480.94747b5b.avif 480w, /media/optimized/pre-wedding-06-800.94747b5b.avif 800w, /media/optimized/pre-wedding-06-1200.94747b5b.avif 1200w, /media/optimized/pre-wedding-06-1600.94747b5b.avif 1600w",
+   "webp": "/media/optimized/pre-wedding-06-480.94747b5b.webp 480w, /media/optimized/pre-wedding-06-800.94747b5b.webp 800w, /media/optimized/pre-wedding-06-1200.94747b5b.webp 1200w, /media/optimized/pre-wedding-06-1600.94747b5b.webp 1600w",
+   "jpeg": "/media/optimized/pre-wedding-06-480.94747b5b.jpg 480w, /media/optimized/pre-wedding-06-800.94747b5b.jpg 800w, /media/optimized/pre-wedding-06-1200.94747b5b.jpg 1200w, /media/optimized/pre-wedding-06-1600.94747b5b.jpg 1600w"
+  },
+  "fallback": "/media/optimized/pre-wedding-06-800.94747b5b.jpg",
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwBACdASoYABAAPt1apkyopSOiMAgBEBuJagCdL14UCf/0v+A8kEmzUrgjyxxy1HgA/uPxoU85m9/Gu9MiPu3UNARj4xmfodf61bRZ9gnsQcPle/DWJq9YyZ4mlkxtU165BOuPagAAAA==",
+  "color": "rgb(56,24,24)"
+ },
+ "/media/pre-wedding-07.jpg": {
+  "hash": "e3dfb3d9",
+  "width": 1000,
+  "height": 1500,
+  "files": [
+   "pre-wedding-07-480.e3dfb3d9.avif",
+   "pre-wedding-07-480.e3dfb3d9.webp",
+   "pre-wedding-07-480.e3dfb3d9.jpg",
+   "pre-wedding-07-800.e3dfb3d9.avif",
+   "pre-wedding-07-800.e3dfb3d9.webp",
+   "pre-wedding-07-800.e3dfb3d9.jpg",
+   "pre-wedding-07-1000.e3dfb3d9.avif",
+   "pre-wedding-07-1000.e3dfb3d9.webp",
+   "pre-wedding-07-1000.e3dfb3d9.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-07-480.e3dfb3d9.avif 480w, /media/optimized/pre-wedding-07-800.e3dfb3d9.avif 800w, /media/optimized/pre-wedding-07-1000.e3dfb3d9.avif 1000w",
+   "webp": "/media/optimized/pre-wedding-07-480.e3dfb3d9.webp 480w, /media/optimized/pre-wedding-07-800.e3dfb3d9.webp 800w, /media/optimized/pre-wedding-07-1000.e3dfb3d9.webp 1000w",
+   "jpeg": "/media/optimized/pre-wedding-07-480.e3dfb3d9.jpg 480w, /media/optimized/pre-wedding-07-800.e3dfb3d9.jpg 800w, /media/optimized/pre-wedding-07-1000.e3dfb3d9.jpg 1000w"
+  },
+  "fallback": "/media/optimized/pre-wedding-07-800.e3dfb3d9.jpg",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwBQCdASoYACQAPt1or1EopaQipWmZEBuJYwDI1FrxHws7oQCjXsvRd/Q0hy7vsAiv09iU/6mxAADNwTsUOSxz08pts52Ck2EAQKYEZn/WZ9AzKip2jsMpFAq6i1aP5TcYA3FnBfExKF3zDutywFJ0L3ZZ3x7fV9yHy4W0CfGDwVnNqtwHcVV9On4yb3gAAAA=",
+  "color": "rgb(168,184,184)"
+ },
+ "/media/pre-wedding-08.jpg": {
+  "hash": "ef8c68b3",
+  "width": 1200,
+  "height": 1500,
+  "files": [
+   "pre-wedding-08-480.ef8c68b3.avif",
+   "pre-wedding-08-480.ef8c68b3.webp",
+   "pre-wedding-08-480.ef8c68b3.jpg",
+   "pre-wedding-08-800.ef8c68b3.avif",
+   "pre-wedding-08-800.ef8c68b3.webp",
+   "pre-wedding-08-800.ef8c68b3.jpg",
+   "pre-wedding-08-1200.ef8c68b3.avif",
+   "pre-wedding-08-1200.ef8c68b3.webp",
+   "pre-wedding-08-1200.ef8c68b3.jpg"
+  ],
+  "srcset": {
+   "avif": "/media/optimized/pre-wedding-08-480.ef8c68b3.avif 480w, /media/optimized/pre-wedding-08-800.ef8c68b3.avif 800w, /media/optimized/pre-wedding-08-1200.ef8c68b3.avif 1200w",
+   "webp": "/media/optimized/pre-wedding-08-480.ef8c68b3.webp 480w, /media/optimized/pre-wedding-08-800.ef8c68b3.webp 800w, /media/optimized/pre-wedding-08-1200.ef8c68b3.webp 1200w",
+   "jpeg": "/media/optimized/pre-wedding-08-480.ef8c68b3.jpg 480w, /media/optimized/pre-wedding-08-800.ef8c68b3.jpg 800w, /media/optimized/pre-wedding-08-1200.ef8c68b3.jpg 1200w"
+  },
+  "fallback": "/media/optimized/pre-wedding-08-800.ef8c68b3.jpg",
+  "lqip": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAABwBgCdASoYAB4APt1epkyopSOiMAgBEBuJbACsOUFTy7/xa5rtxqfIqtbXnxa0S4tdu1MjuvPFAciUt8gA/qn1FVlNYk3UHgdpgBlYut0mqlEr++8ayKJhkWQFcwKxsMNvrHgZ6/oegX9GTSotJs3Gni4qMAwGLhY/ONXfjGVE0MLbzunfQHFNVmqN2FzvIthXckr3Lna+ttHwnGLfuJnav8EfUSZA9safvPiziDDm7bjewy2aaR+/BiXln+uaGIDbs3y6ul6hLdbfTKYvnFDwVS1XBYe1TJe1YEBlFRW7JuqQrj+o1w23uEq8Di9TyFokv0IW5UoBcy3VjvmUAAAA",
+  "color": "rgb(248,248,232)"
+ }
+}
